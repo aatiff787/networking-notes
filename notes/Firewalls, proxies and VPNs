@@ -1,0 +1,69 @@
+# Firewalls, Proxies and VPNs
+
+## 1. What is a Firewall?
+
+A **firewall** is a network security system that monitors and controls incoming and outgoing network traffic based on predefined security rules.
+
+It acts as a barrier between trusted and untrusted networks.
+
+### Functions of a Firewall
+
+1. Blocks unauthorized network access.
+2. Allows permitted network traffic.
+3. Monitors incoming and outgoing connections.
+4. Protects systems from certain network attacks.
+5. Helps enforce network security policies.
+
+### Types of Firewalls
+
+**1. Packet Filtering Firewall**
+- Examines individual packets.
+- Filters traffic using IP addresses, port numbers and protocols.
+- Allows or blocks packets based on predefined rules.
+
+**2. Stateful Inspection Firewall**
+- Tracks active network connections.
+- Examines packets in the context of connection state.
+- Allows legitimate traffic based on connection information and security rules.
+
+**3. Proxy Firewall**
+- Acts as an intermediary between clients and external servers.
+- Receives and evaluates requests before forwarding them.
+- Can inspect application-level traffic.
+
+**4. Next-Generation Firewall (NGFW)**
+- Provides advanced traffic inspection.
+- May include intrusion prevention, application awareness and malware detection features.
+
+### How a Firewall Works
+
+```text
+       INTERNAL NETWORK
+              |
+              v
+          FIREWALL
+              |
+       Checks Security Rules
+              |
+        +-----+-----+
+        |           |
+      Allowed     Blocked
+        |           |
+        v           X
+    Internet     Rejected
+```
+
+---
+
+## 2. What is a Proxy Server?
+
+A **proxy server** is an intermediary server that receives requests from a client and forwards them to another server.
+
+Instead of communicating directly with the destination server, the client communicates through the proxy.
+
+### Functions of a Proxy Server
+
+1. Hides the client's IP address from the destination server.
+2. Filters website access.
+3. Can cache frequently requested content.
+4. Helps monitor internet usage
